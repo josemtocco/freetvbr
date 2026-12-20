@@ -1,8 +1,8 @@
 #EXTM3U x-tvg-url=""
 
 # Lista gerada automaticamente a partir de freetv.studio (canais do Brasil)
-# Atualizada em: 2026-12-19T17:44:24-03:00
-# Canais nesta lista: 232
+# Atualizada em: 2026-12-19T23:51:31-03:00
+# Canais nesta lista: 233
 # Para SS IPTV: remova e adicione a lista novamente se ela for atualizada
 
 #EXTINF:-1 tvg-name="Adesso TV" tvg-logo="https://i.imgur.com/KgetM8j.png" group-title="Geral" content-type="video",Adesso TV
@@ -40,7 +40,7 @@ http://www.portalcultura.com.br/playerhtml/funtelpa/tv_funtelpa/playlist.m3u8
 #EXTINF:-1 tvg-name="Demais TV" tvg-logo="https://i.imgur.com/Md3xibE.png" group-title="Geral" content-type="video",Demais TV
 https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 #EXTINF:-1 tvg-name="EUTV" tvg-logo="https://i.imgur.com/8PxpamC.png" group-title="Geral" content-type="video",EUTV
-https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
+https://srt01.logicahost.com.br/kc_eutv/index.m3u8
 #EXTINF:-1 tvg-name="Fala Litoral" tvg-logo="https://i.imgur.com/NF6PL8O.png" group-title="Geral" content-type="video",Fala Litoral
 https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
 #EXTINF:-1 tvg-name="Globoplay Novelas" tvg-logo="https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png" group-title="Geral" content-type="video",Globoplay Novelas
@@ -250,7 +250,7 @@ https://isaocorp.cloudecast.com/ngt/index.m3u8
 #EXTINF:-1 tvg-name="Show do Milhao" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/b/b2/Show_do_Milh%C3%A3o_Logo_2024.webp" group-title="Entretenimento" content-type="video",Show do Milhao
 https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8
 #EXTINF:-1 tvg-name="Sony Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="Entretenimento" content-type="video",Sony Channel
-https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
+http://170.83.16.50/SONY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-name="TV Curuca" tvg-logo="https://i.imgur.com/JdCKNZ4.png" group-title="Entretenimento" content-type="video",TV Curuca
 https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Digital Birigui" tvg-logo="https://i.imgur.com/B5ZTMzY.png" group-title="Entretenimento" content-type="video",TV Digital Birigui
@@ -350,9 +350,9 @@ http://170.83.16.50/BAND_SPORTS/index.m3u8
 #EXTINF:-1 tvg-name="Combate" tvg-logo="https://i.imgur.com/ZPYK5jr.png" group-title="Esportes" content-type="video",Combate
 http://143.14.134.107/167/index.m3u8
 #EXTINF:-1 tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Esportes" content-type="video",ESPN
-http://181.78.197.59:8000/play/a07z/index.m3u8
+http://190.83.2.182:8090/ESPN/index.m3u8
 #EXTINF:-1 tvg-name="ESPN 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Esportes" content-type="video",ESPN 3
-http://181.78.197.59:8000/play/a081/index.m3u8
+http://190.83.2.182:8090/ESPN3/index.m3u8
 #EXTINF:-1 tvg-name="ESPN 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="Esportes" content-type="video",ESPN 4
 http://181.78.197.59:8000/play/a07n/index.m3u8
 #EXTINF:-1 tvg-name="TVMatic Fight" tvg-logo="https://i.imgur.com/l5PBcKN.png" group-title="Esportes" content-type="video",TVMatic Fight
@@ -394,7 +394,7 @@ https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Assembleia Piaui" tvg-logo="https://i.imgur.com/eMguSjM.png" group-title="Legislativo" content-type="video",TV Assembleia Piaui
 https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Camara" tvg-logo="https://i.imgur.com/Sdou1Ab.png" group-title="Legislativo" content-type="video",TV Camara
-http://186.219.52.187/tv_camara/index.m3u8
+https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-name="TV Camara Salvador" tvg-logo="https://i.imgur.com/VEXEzSx.png" group-title="Legislativo" content-type="video",TV Camara Salvador
 https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Justica" tvg-logo="https://i.imgur.com/rOQKiMO.png" group-title="Legislativo" content-type="video",TV Justica
@@ -425,6 +425,8 @@ https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8
 https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8
 #EXTINF:-1 tvg-name="Amazon Sat" tvg-logo="https://i.imgur.com/7rjCS5i.png" group-title="Outros" content-type="video",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+#EXTINF:-1 tvg-name="Canal 25 Jundiai" tvg-logo="https://i.imgur.com/7igGMwH.png" group-title="Outros" content-type="video",Canal 25 Jundiai
+https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 #EXTINF:-1 tvg-name="Canal do Boi" tvg-logo="https://i.imgur.com/pVM5MhS.png" group-title="Outros" content-type="video",Canal do Boi
 http://170.83.16.50/CANAL_DO_BOI/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Theater" tvg-logo="https://i.imgur.com/T07gvEb.png" group-title="Outros" content-type="video",Discovery Theater
